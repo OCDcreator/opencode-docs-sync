@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-11-29T13:07:39.241Z",
+  "lastSync": "2026-11-30T15:05:34.420Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "1564bd56ea7e733e98f5a017aa9eb63d92e9f472",
-  "upstreamMsg": "perf(core): gzip request bodies sent to OpenCode endpoints (#67053)"
+  "upstreamSha": "6bfb66a53629be74768bb0ad37d3ccfb53beba75",
+  "upstreamMsg": "fix(core): close a removed machine's peer links (#67160)"
 }
