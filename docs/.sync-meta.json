@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-11-30T15:05:34.420Z",
+  "lastSync": "2026-12-01T22:23:50.417Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "6bfb66a53629be74768bb0ad37d3ccfb53beba75",
-  "upstreamMsg": "fix(core): close a removed machine's peer links (#67160)"
+  "upstreamSha": "82fba138b072613a7e450a4407a8eb5ee9baf2cb",
+  "upstreamMsg": "feat(codemode): raw text input blocks for execute (#67579)"
 }
