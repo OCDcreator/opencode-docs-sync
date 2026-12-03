@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-01T22:23:50.417Z",
+  "lastSync": "2026-12-03T03:35:29.466Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "82fba138b072613a7e450a4407a8eb5ee9baf2cb",
-  "upstreamMsg": "feat(codemode): raw text input blocks for execute (#67579)"
+  "upstreamSha": "b6eedbdcc2cd30f4b528c0ba2e44aab7c246cb12",
+  "upstreamMsg": "fix(core): revive dropped MCP servers when opening event subscriptions (#67902)"
 }
