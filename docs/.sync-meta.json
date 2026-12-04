@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-03T03:35:29.466Z",
+  "lastSync": "2026-12-04T05:03:34.789Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "b6eedbdcc2cd30f4b528c0ba2e44aab7c246cb12",
-  "upstreamMsg": "fix(core): revive dropped MCP servers when opening event subscriptions (#67902)"
+  "upstreamSha": "8036fccf0b72912e7b0f175e0c86c23d09467a28",
+  "upstreamMsg": "fix(session-ui): space subagent reports evenly between tool groups (#68152)"
 }
