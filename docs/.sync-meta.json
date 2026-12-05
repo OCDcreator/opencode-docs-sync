@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-04T05:03:34.789Z",
+  "lastSync": "2026-12-05T13:08:39.814Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "8036fccf0b72912e7b0f175e0c86c23d09467a28",
-  "upstreamMsg": "fix(session-ui): space subagent reports evenly between tool groups (#68152)"
+  "upstreamSha": "67e59247f17f44bf631a58db8896f6b590834169",
+  "upstreamMsg": "docs(console): improve the Batch API page (#68481)"
 }
