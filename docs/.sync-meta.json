@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-11T20:38:20.525Z",
+  "lastSync": "2026-12-12T19:25:39.170Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "55c5fc6724fb9406feb2c8c4faf49241468060fd",
-  "upstreamMsg": "fix(ai-rs): fail Cohere streams on ERROR and TIMEOUT finish reasons (#70174)"
+  "upstreamSha": "3d943082af14292ad50b9f2543465e6a1d0bc35c",
+  "upstreamMsg": "feat(app): translate Go onboarding (#70463)"
 }
