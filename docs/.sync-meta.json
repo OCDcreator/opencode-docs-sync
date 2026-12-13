@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-12T19:25:39.170Z",
+  "lastSync": "2026-12-13T18:56:30.319Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "3d943082af14292ad50b9f2543465e6a1d0bc35c",
-  "upstreamMsg": "feat(app): translate Go onboarding (#70463)"
+  "upstreamSha": "f81ddc121699860dd123c35afde0eb72a2b8d233",
+  "upstreamMsg": "fix(desktop): use tabular numerals for updater progress text (#70724)"
 }
