@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-16T00:08:49.658Z",
+  "lastSync": "2026-12-16T15:13:56.030Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "629c5d91ea24c678036dfedcf19cf305acf18662",
-  "upstreamMsg": "feat(schema): default subagent_join on in local and dev builds (#71501)"
+  "upstreamSha": "839093d5c18f3e70bb3654d1e4402b4ccbda5dc9",
+  "upstreamMsg": "fix(desktop): preserve live review UI state across in-flight refreshes (#71727)"
 }
