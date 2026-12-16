@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-14T20:36:57.344Z",
+  "lastSync": "2026-12-16T00:08:49.658Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "221f2f80babfe2a6f25fa5f2882dbd7044caca69",
-  "upstreamMsg": "feat(core): revoke the OpenCode Console sign-in on logout (#70936)"
+  "upstreamSha": "629c5d91ea24c678036dfedcf19cf305acf18662",
+  "upstreamMsg": "feat(schema): default subagent_join on in local and dev builds (#71501)"
 }
