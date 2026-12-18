@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-17T10:52:00.827Z",
+  "lastSync": "2026-12-18T10:26:02.083Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "a684ed7ed678ea4cef622d959b37770acec5ea77",
-  "upstreamMsg": "fix(desktop): restore spacing between manual tab groups and ungrouped tabs (#72108)"
+  "upstreamSha": "1707173cba5312516c67d3be3811bdd9fa9a8039",
+  "upstreamMsg": "chore(desktop): bump rune pin to f63b03855a (#72812)"
 }
