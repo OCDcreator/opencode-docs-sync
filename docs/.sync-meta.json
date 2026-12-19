@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-18T10:26:02.083Z",
+  "lastSync": "2026-12-19T09:56:02.674Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "1707173cba5312516c67d3be3811bdd9fa9a8039",
-  "upstreamMsg": "chore(desktop): bump rune pin to f63b03855a (#72812)"
+  "upstreamSha": "17886c3648bcf0493b5963d9a9876e68d4469b91",
+  "upstreamMsg": "perf(updater): forward install_with_click_epoch_us in LocalizedPlatform (#73464)"
 }
