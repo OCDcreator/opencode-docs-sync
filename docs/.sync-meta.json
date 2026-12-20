@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-19T09:56:02.674Z",
+  "lastSync": "2026-12-20T09:59:18.951Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "17886c3648bcf0493b5963d9a9876e68d4469b91",
-  "upstreamMsg": "perf(updater): forward install_with_click_epoch_us in LocalizedPlatform (#73464)"
+  "upstreamSha": "b94202895192233826059b1158bc9a67f6f21bff",
+  "upstreamMsg": "perf(desktop): outline remaining generic timeline row views in session-view (#73845)"
 }
