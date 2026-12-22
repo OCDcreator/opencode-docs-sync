@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-21T11:39:16.748Z",
+  "lastSync": "2026-12-22T11:14:50.163Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "92fb0c325bcd68dc60de174cd9035fb4a3f7b16f",
-  "upstreamMsg": "perf(kit,session-view): stream-extract and batch file patches without repeated metadata decompression (#74416)"
+  "upstreamSha": "3ceec2c1bf77494636469ba7bd3aa91b18c75420",
+  "upstreamMsg": "perf(desktop): split offline copy and undo persistence into restore_copies chunk (#75128)"
 }
