@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-23T11:18:09.261Z",
+  "lastSync": "2026-12-24T11:17:16.226Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "f84772902995142eea927ae5fc05282dc5ab91fe",
-  "upstreamMsg": "fix(cli-rs): fix Windows test and PATH lookup failures from check-cli-rs (#75575)"
+  "upstreamSha": "07c65373387cd49fcc98ae19e943a03c277510d5",
+  "upstreamMsg": "feat(desktop): replace No project with an experimental Home folder (#75716)"
 }
