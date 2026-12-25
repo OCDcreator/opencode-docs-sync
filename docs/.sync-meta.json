@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-24T11:17:16.226Z",
+  "lastSync": "2026-12-25T11:25:18.458Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "07c65373387cd49fcc98ae19e943a03c277510d5",
-  "upstreamMsg": "feat(desktop): replace No project with an experimental Home folder (#75716)"
+  "upstreamSha": "2b6fbdf18b0f65b3a5026aebc717a3bf419064fa",
+  "upstreamMsg": "fix(desktop): keep readable prose aligned and tighten table detection (#76154)"
 }
