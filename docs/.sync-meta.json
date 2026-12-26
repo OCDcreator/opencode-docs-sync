@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-25T11:25:18.458Z",
+  "lastSync": "2026-12-26T10:53:07.766Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "2b6fbdf18b0f65b3a5026aebc717a3bf419064fa",
-  "upstreamMsg": "fix(desktop): keep readable prose aligned and tighten table detection (#76154)"
+  "upstreamSha": "6b0543969a35796b8dbdb5f743969f13644ae825",
+  "upstreamMsg": "fix(core): load disk and MCP skills before external plugins (#76371)"
 }
