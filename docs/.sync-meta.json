@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-26T10:53:07.766Z",
+  "lastSync": "2026-12-27T11:01:13.374Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "6b0543969a35796b8dbdb5f743969f13644ae825",
-  "upstreamMsg": "fix(core): load disk and MCP skills before external plugins (#76371)"
+  "upstreamSha": "54fe816bffbf9c9ca9313c838850552b2c350488",
+  "upstreamMsg": "fix(core): log failed session title generation (#71829)"
 }
