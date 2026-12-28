@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-27T11:01:13.374Z",
+  "lastSync": "2026-12-28T12:55:11.141Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "54fe816bffbf9c9ca9313c838850552b2c350488",
-  "upstreamMsg": "fix(core): log failed session title generation (#71829)"
+  "upstreamSha": "4b0d5eb93337a740b5ab0e028ddd18af134e0a10",
+  "upstreamMsg": "fix(desktop): discover Chromium extensions in linked User Data folders (#76880)"
 }
