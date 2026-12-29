@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-28T12:55:11.141Z",
+  "lastSync": "2026-12-29T12:11:55.539Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "4b0d5eb93337a740b5ab0e028ddd18af134e0a10",
-  "upstreamMsg": "fix(desktop): discover Chromium extensions in linked User Data folders (#76880)"
+  "upstreamSha": "dfe613048333ca4a6c46d34b4b315cd93f488b20",
+  "upstreamMsg": "fix(desktop): restore fullscreen windows on saved monitor and bump rune to ec7aade8c8 (#77152)"
 }
