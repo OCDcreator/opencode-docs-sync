@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-29T12:11:55.539Z",
+  "lastSync": "2026-12-30T11:41:03.727Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "dfe613048333ca4a6c46d34b4b315cd93f488b20",
-  "upstreamMsg": "fix(desktop): restore fullscreen windows on saved monitor and bump rune to ec7aade8c8 (#77152)"
+  "upstreamSha": "8bbf65c9992a07bd24ac99d7e7c4733f7e76c2bf",
+  "upstreamMsg": "fix(desktop): hide Allow always on unsavable permission notifications (#77448)"
 }
