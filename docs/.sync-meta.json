@@ -1,7 +1,7 @@
 {
-  "lastSync": "2027-01-01T12:25:28.685Z",
+  "lastSync": "2027-01-02T11:14:26.955Z",
   "upstreamRepo": "anomalyco/opencode",
   "upstreamRef": "dev",
-  "upstreamSha": "473cf45d582a5b6b58c54fce11e1543590297ca4",
-  "upstreamMsg": "feat(desktop): accept ui/message and ui/update-model-context from MCP Apps (#77948)"
+  "upstreamSha": "657bf3e1f281431090fb1e530d97c7e5f5b42f3c",
+  "upstreamMsg": "fix(cli-rs): trim and ignore blank OTEL service env vars (#78085)"
 }
